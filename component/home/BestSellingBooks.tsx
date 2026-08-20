@@ -215,6 +215,7 @@ export default function BestSellingBooks() {
                             src={book.imageSrc}
                             alt={book.title}
                             fill
+                            unoptimized
                             className="object-contain transition-transform duration-300 group-hover:scale-105 drop-shadow-md"
                             style={{ padding: IMAGE_PADDING }}
                           />
