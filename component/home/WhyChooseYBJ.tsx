@@ -47,7 +47,7 @@ export default function WhyChooseYBJ() {
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         {/* Heading */}
         <h2 className="mb-6 text-left font-serif text-2xl font-bold tracking-tight text-neutral-900 sm:mb-8 sm:text-3xl">
-          Why Choose YBJ?
+          Why Choose Xintral Books?
         </h2>
 
         {/* Cards Grid */}

@@ -90,8 +90,7 @@ export default function Hero() {
           "
         >
           Discover books that inspire, educate, and entertain. From
-          bestsellers to hidden gems – find your next great read at YBJ
-          Book Store.
+          bestsellers to hidden gems – find your next great read at Xintral Books.
         </p>
 
         {/* Search bar */}
@@ -147,7 +146,7 @@ export default function Hero() {
         {/* Buttons */}
         <div className="mt-7 sm:mt-9 flex items-center gap-6 sm:gap-8">
           <Link
-            href="/xintral"
+            href="/catalogue"
             className="
               group inline-flex items-center gap-2
               rounded-full bg-neutral-900 text-white
@@ -165,8 +164,10 @@ export default function Hero() {
             />
           </Link>
 
-          <Link
-            href="/xintral"
+          <a
+            href="https://wa.me/923120031236?text=Hi%20Xintral%20Books,%20I%20want%20to%20learn%20more."
+            target="_blank"
+            rel="noopener noreferrer"
             className="
               relative inline-block
               text-sm sm:text-base font-medium text-neutral-900
@@ -181,7 +182,7 @@ export default function Hero() {
             "
           >
             Learn More
-          </Link>
+          </a>
         </div>
       </div>
     </section>

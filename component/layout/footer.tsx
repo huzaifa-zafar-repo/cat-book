@@ -3,11 +3,9 @@ import Link from "next/link";
 import { Mail, Phone, MapPin } from "lucide-react";
 
 const QUICK_LINKS = [
-  { label: "Home", href: "/xintral" },
-  { label: "Categories", href: "/xintral" },
-  { label: "Best Sellers", href: "/xintral" },
-  { label: "New Arrivals", href: "/xintral" },
-  { label: "About Us", href: "/xintral" },
+  { label: "Home", href: "/" },
+  { label: "Catalogue", href: "/catalogue" },
+  { label: "Best Sellers", href: "/bestsellers" },
 ];
 
 const CUSTOMER_LINKS = [
@@ -28,10 +26,10 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           {/* Column 1 — Brand */}
           <div className="flex flex-col items-start">
-            <Link href="/xintral" aria-label="YBJ Home" className="inline-flex">
+            <Link href="/" aria-label="Xintral Books Home" className="inline-flex">
               <Image
                 src="/assets/logo.png"
-                alt="YBJ"
+                alt="Xintral Books"
                 width={160}
                 height={64}
                 className="h-12 w-auto sm:h-14 lg:h-[58px] brightness-0 invert object-contain"
@@ -50,7 +48,7 @@ export default function Footer() {
             <ul className="mt-4 flex flex-col gap-3">
               {QUICK_LINKS.map((link, idx) => (
                 <li key={idx}>
-                  <Link href="/xintral" className={linkClasses}>
+                  <Link href={link.href} className={linkClasses}>
                     {link.label}
                   </Link>
                 </li>
@@ -66,9 +64,14 @@ export default function Footer() {
             <ul className="mt-4 flex flex-col gap-3">
               {CUSTOMER_LINKS.map((link, idx) => (
                 <li key={idx}>
-                  <Link href="/xintral" className={linkClasses}>
+                  <a
+                    href="https://wa.me/923120031236?text=Hi%20Xintral%20Books,%20I%20want%20to%20get%20in%20touch."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={linkClasses}
+                  >
                     {link.label}
-                  </Link>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -110,7 +113,7 @@ export default function Footer() {
         <div className="mt-10 border-t border-white/10 pt-5 sm:mt-12">
           <div className="flex flex-col items-center gap-3 text-center sm:flex-row sm:justify-between sm:text-left">
             <p className="text-xs text-neutral-500">
-              © 2026 YBJ. All rights reserved.
+              © 2026 Xintral Books. All rights reserved.
             </p>
             <div className="flex items-center gap-5">
               <Link
